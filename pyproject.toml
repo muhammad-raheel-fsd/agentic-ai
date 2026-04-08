@@ -9,4 +9,5 @@ dependencies = [
     "isort>=8.0.1",
     "langchain>=1.2.15",
     "langchain-google-genai>=4.2.1",
+    "python-dotenv>=1.2.2",
 ]
