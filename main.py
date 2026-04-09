@@ -10,6 +10,10 @@ print(
 
 
 def main():
+    from langchain_components.chat_llms.default_llm import get_default_llm
+
+    llm = get_default_llm()
+    llm.invoke("What is the capital of France?")
     print("Hello from agentic-ai-engineering!")
 
 
